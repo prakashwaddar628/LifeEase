@@ -15,6 +15,7 @@ import { AgeCalculator } from './pages/AgeCalculator';
 import { QRGenerator } from './pages/QRGenerator';
 import { PercentageCalculator } from './pages/PercentageCalculator';
 import { CurrencyConverter } from './pages/CurrencyConverter';
+import { ComingSoon } from './pages/ComingSoon';
 
 function App() {
     return (
@@ -41,6 +42,9 @@ function App() {
                     <Route path="utilities/word-counter" element={<WordCounter />} />
                     <Route path="utilities/age-calculator" element={<AgeCalculator />} />
                     <Route path="utilities/qr" element={<QRGenerator />} />
+                    
+                    {/* Catch-all route for unimplemented tools */}
+                    <Route path="*" element={<ComingSoon />} />
                 </Route>
             </Routes>
         </BrowserRouter>
