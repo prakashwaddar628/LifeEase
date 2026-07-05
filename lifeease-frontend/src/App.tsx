@@ -10,6 +10,11 @@ import { BMICalculator } from './pages/BMICalculator';
 import { PasswordGenerator } from './pages/PasswordGenerator';
 import { WordCounter } from './pages/WordCounter';
 import { CGPACalculator } from './pages/CGPACalculator';
+import { GSTCalculator } from './pages/GSTCalculator';
+import { AgeCalculator } from './pages/AgeCalculator';
+import { QRGenerator } from './pages/QRGenerator';
+import { PercentageCalculator } from './pages/PercentageCalculator';
+import { CurrencyConverter } from './pages/CurrencyConverter';
 
 function App() {
     return (
@@ -21,15 +26,21 @@ function App() {
                     
                     <Route path="finance/bill-splitter" element={<SmartBillSplitter />} />
                     <Route path="finance/emi" element={<EMICalculator />} />
+                    <Route path="finance/gst" element={<GSTCalculator />} />
                     
                     <Route path="travel/fuel-cost" element={<FuelCostCalculator />} />
                     
                     <Route path="health/bmi" element={<BMICalculator />} />
                     
                     <Route path="student/cgpa" element={<CGPACalculator />} />
+                    <Route path="student/percentage" element={<PercentageCalculator />} />
+                    
+                    <Route path="converters/currency" element={<CurrencyConverter />} />
                     
                     <Route path="utilities/password-generator" element={<PasswordGenerator />} />
                     <Route path="utilities/word-counter" element={<WordCounter />} />
+                    <Route path="utilities/age-calculator" element={<AgeCalculator />} />
+                    <Route path="utilities/qr" element={<QRGenerator />} />
                 </Route>
             </Routes>
         </BrowserRouter>

@@ -24,6 +24,7 @@ export const TOOLS = [
     // Student
     { id: 'cgpa-calculator', title: 'CGPA Calculator', desc: 'Calculate your cumulative grade point average.', path: '/student/cgpa', categoryId: 'student', icon: GraduationCap, featured: false },
     { id: 'attendance-calculator', title: 'Attendance Calculator', desc: 'Find out how many classes you can bunk.', path: '/student/attendance', categoryId: 'student', icon: Clock, featured: false },
+    { id: 'percentage-calculator', title: 'Percentage Calculator', desc: 'Calculate percentages in multiple ways.', path: '/student/percentage', categoryId: 'student', icon: Calculator, featured: false },
     
     // Converters
     { id: 'currency-converter', title: 'Currency Converter', desc: 'Live exchange rates for global currencies.', path: '/converters/currency', categoryId: 'converters', icon: IndianRupee, featured: false },
@@ -34,6 +35,7 @@ export const TOOLS = [
     
     // Utilities
     { id: 'password-generator', title: 'Password Generator', desc: 'Create strong, secure passwords.', path: '/utilities/password-generator', categoryId: 'utilities', icon: Lock, featured: false },
+    { id: 'age-calculator', title: 'Age Calculator', desc: 'Calculate your exact age in years, months, and days.', path: '/utilities/age-calculator', categoryId: 'utilities', icon: Settings, featured: false },
     { id: 'word-counter', title: 'Word Counter', desc: 'Count words, characters, and paragraphs.', path: '/utilities/word-counter', categoryId: 'utilities', icon: FileText, featured: false },
     { id: 'qr-generator', title: 'QR Code Generator', desc: 'Convert text or URLs to QR codes.', path: '/utilities/qr', categoryId: 'utilities', icon: QrCode, featured: false },
     { id: 'text-case', title: 'Text Case Converter', desc: 'UPPERCASE, lowercase, Title Case.', path: '/utilities/text-case', categoryId: 'utilities', icon: Code, featured: false }
