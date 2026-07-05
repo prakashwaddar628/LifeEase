@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+
+# Java/Spring Boot
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
